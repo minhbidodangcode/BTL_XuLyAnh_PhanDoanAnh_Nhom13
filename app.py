@@ -229,7 +229,22 @@ col_click_ctrl, col_click_view = st.columns([1.1, 2.4])
 
 with col_click_ctrl:
     st.markdown("**⚙️ Tùy chỉnh tham số bóc tách:**")
-    engine_key = "watershed_marker"
+    engine_choice = st.radio(
+        "Động cơ giải thuật bóc tách (Chuẩn 1-Click):",
+        [
+            "🌊 Watershed Flooding có Marker (Pure NumPy - Chuẩn đề bài)",
+            "⚡ GrabCut Energy Minimization (OpenCV - Đối chiếu kiểm chứng)",
+            "🧩 SLIC Superpixel Segments (Pure NumPy - Gom nhóm siêu điểm ảnh)"
+        ],
+        index=0,
+        help="Chọn phương pháp giải thuật bóc tách: Marker Watershed mô phỏng ngập lụt Pure NumPy theo chuẩn đề bài; GrabCut tối thiểu hóa năng lượng vết cắt đồ thị; SLIC gom nhóm siêu điểm ảnh."
+    )
+    if "Watershed" in engine_choice:
+        engine_key = "watershed_marker"
+    elif "GrabCut" in engine_choice:
+        engine_key = "grabcut"
+    else:
+        engine_key = "slic_superpixel"
 
     smooth_edge = st.checkbox("Khử răng cưa & Làm mịn viền (Alpha Matting)", value=True, key="sm_edge", help="Làm mịn đường biên ngoài của vật thể bằng bộ lọc Gaussian làm mờ viền (feathering) giúp ghép lên nền mới không bị gãy hạt pixel")
     feather_r = st.slider("Độ mờ viền (Feather px):", min_value=0, max_value=5, value=2, key="ft_r", help="Bán kính làm mờ viền (px) tạo dải chuyển mượt mà giữa vật thể và nền mới") if smooth_edge else 0
@@ -314,7 +329,7 @@ with col_click_view:
                     mime="image/png"
                 )
             with col_time:
-                st.success(f"⏱️ Thời gian bóc tách: **{t_click_total:.1f} ms** | Động cơ: **Marker-Controlled Watershed (Pure NumPy)** | Tọa độ mầm: **({click_x}, {click_y})**")
+                st.success(f"⏱️ Thời gian bóc tách: **{t_click_total:.1f} ms** | Động cơ: **{engine_choice.split('(')[0].strip()}** | Tọa độ mầm: **({click_x}, {click_y})**")
 
         except Exception as e:
             st.error(f"Lỗi khi thực thi tách nền: {str(e)}")

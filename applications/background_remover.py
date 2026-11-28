@@ -136,21 +136,21 @@ def _watershed_marker_click_engine(
     kernel_m = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3))
     gradient = cv2.dilate(gray, kernel_m) - cv2.erode(gray, kernel_m)
 
-    # 3. Phân vùng không gian an toàn (Safe Spatial Prior) từ cú click
+    # 3. Phân vùng không gian thích ứng (Adaptive Spatial Prior) từ cú click
     yy, xx = np.mgrid[0:h, 0:w]
     dist_from_click = np.hypot(xx - click_x, yy - click_y)
     diag = np.hypot(h, w)
 
-    # Viền ảnh xa cú click (> 45px) là nền an toàn (không đánh nhãn nhầm vật thể sát mép)
-    is_border = (xx < 3) | (xx >= w - 3) | (yy < 3) | (yy >= h - 3)
-    safe_bg = is_border & (dist_from_click > 45)
-    # Vùng quá xa cú click (> 0.60 * diag) là nền, ngăn tràn sang vật thể khác trong ảnh đa vật thể
-    very_far = dist_from_click > (0.60 * diag)
+    # Bán kính tập trung đối tượng mục tiêu (đủ rộng cho cả giày, túi, laptop)
+    R_focus = max(min(h, w) * 0.65, 80)
+    is_border = (xx < 2) | (xx >= w - 2) | (yy < 2) | (yy >= h - 2)
+    safe_bg = is_border & (dist_from_click > 35)
+    very_far = dist_from_click > (0.80 * diag)
 
-    # 4. Ước lượng phân bố tiền cảnh/hậu cảnh ban đầu
+    # 4. Ước lượng phân bố tiền cảnh/hậu cảnh bằng năng lượng
     gc_mask = np.full((h, w), cv2.GC_PR_BGD, dtype=np.uint8)
+    gc_mask[dist_from_click <= R_focus] = cv2.GC_PR_FGD
     gc_mask[safe_bg | very_far] = cv2.GC_BGD
-    gc_mask[dist_from_click <= 45] = cv2.GC_PR_FGD
     cv2.circle(gc_mask, (click_x, click_y), max(marker_radius, 6), cv2.GC_FGD, -1)
 
     bgdModel = np.zeros((1, 65), np.float64)
@@ -165,8 +165,7 @@ def _watershed_marker_click_engine(
     lbl, n = ndimage.label(candidate_closed)
     click_lbl = lbl[click_y, click_x]
     if click_lbl == 0:
-        # Nếu click rơi vào chi tiết mảnh hoặc khe viền, tìm nhãn gần nhất trong bán kính 4px
-        patch = lbl[max(0, click_y - 4):min(h, click_y + 5), max(0, click_x - 4):min(w, click_x + 5)]
+        patch = lbl[max(0, click_y - 5):min(h, click_y + 6), max(0, click_x - 5):min(w, click_x + 6)]
         valid = patch[patch > 0]
         if len(valid) > 0:
             click_lbl = int(np.bincount(valid).argmax())
@@ -174,8 +173,7 @@ def _watershed_marker_click_engine(
     if click_lbl > 0:
         main_comp = (lbl == click_lbl)
         dist_to_main = ndimage.distance_transform_edt(~main_comp)
-        # Giữ lại các chi tiết đa màu/phụ kiện gắn liền (dây xích, móc khóa, tròng kính, dây giày) trong phạm vi 12px
-        obj_scope = (candidate_fg == 1) & (dist_to_main <= 12)
+        obj_scope = (candidate_fg == 1) & (dist_to_main <= 16)
     else:
         obj_scope = (candidate_fg == 1)
 
@@ -209,18 +207,19 @@ def _grabcut_click_engine(
     img_rgb: np.ndarray, click_x: int, click_y: int,
     h: int, w: int, marker_radius: int
 ) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """GrabCut khởi tạo từ cú nhấp chuột duy nhất với Safe Spatial Prior."""
+    """GrabCut khởi tạo từ cú nhấp chuột duy nhất với Adaptive Spatial Prior."""
     mask = np.full((h, w), cv2.GC_PR_BGD, dtype=np.uint8)
     yy, xx = np.mgrid[0:h, 0:w]
     dist_from_click = np.hypot(xx - click_x, yy - click_y)
     diag = np.hypot(h, w)
 
-    is_border = (xx < 3) | (xx >= w - 3) | (yy < 3) | (yy >= h - 3)
-    safe_bg = is_border & (dist_from_click > 45)
-    very_far = dist_from_click > (0.60 * diag)
+    R_focus = max(min(h, w) * 0.65, 80)
+    is_border = (xx < 2) | (xx >= w - 2) | (yy < 2) | (yy >= h - 2)
+    safe_bg = is_border & (dist_from_click > 35)
+    very_far = dist_from_click > (0.80 * diag)
 
+    mask[dist_from_click <= R_focus] = cv2.GC_PR_FGD
     mask[safe_bg | very_far] = cv2.GC_BGD
-    mask[dist_from_click <= 45] = cv2.GC_PR_FGD
     cv2.circle(mask, (click_x, click_y), max(marker_radius, 6), cv2.GC_FGD, -1)
 
     bgdModel = np.zeros((1, 65), np.float64)
@@ -234,7 +233,7 @@ def _grabcut_click_engine(
     lbl, n = ndimage.label(candidate_closed)
     click_lbl = lbl[click_y, click_x]
     if click_lbl == 0:
-        patch = lbl[max(0, click_y - 4):min(h, click_y + 5), max(0, click_x - 4):min(w, click_x + 5)]
+        patch = lbl[max(0, click_y - 5):min(h, click_y + 6), max(0, click_x - 5):min(w, click_x + 6)]
         valid = patch[patch > 0]
         if len(valid) > 0:
             click_lbl = int(np.bincount(valid).argmax())
@@ -242,7 +241,7 @@ def _grabcut_click_engine(
     if click_lbl > 0:
         main_comp = (lbl == click_lbl)
         dist_to_main = ndimage.distance_transform_edt(~main_comp)
-        clean_fg = (candidate_fg == 1) & (dist_to_main <= 12)
+        clean_fg = (candidate_fg == 1) & (dist_to_main <= 16)
     else:
         clean_fg = (candidate_fg == 1)
 
@@ -260,7 +259,7 @@ def _slic_click_engine(
     img_rgb: np.ndarray, click_x: int, click_y: int,
     h: int, w: int, marker_radius: int
 ) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """SLIC Superpixel liên kết từ điểm click với Safe Spatial Prior."""
+    """SLIC Superpixel liên kết từ điểm click với Adaptive Spatial Prior."""
     smoothed = cv2.bilateralFilter(img_rgb, d=7, sigmaColor=50, sigmaSpace=50)
     n_segments = max(120, (h * w) // 1200)
     n_segments = min(n_segments, 350)
@@ -277,14 +276,14 @@ def _slic_click_engine(
     dist_from_click = np.hypot(xx - click_x, yy - click_y)
     diag = np.hypot(h, w)
 
-    # Khởi tạo mô hình màu với Safe Spatial Prior
-    mask = np.full((h, w), cv2.GC_PR_BGD, dtype=np.uint8)
-    is_border = (xx < 3) | (xx >= w - 3) | (yy < 3) | (yy >= h - 3)
-    safe_bg = is_border & (dist_from_click > 45)
-    very_far = dist_from_click > (0.60 * diag)
+    R_focus = max(min(h, w) * 0.65, 80)
+    is_border = (xx < 2) | (xx >= w - 2) | (yy < 2) | (yy >= h - 2)
+    safe_bg = is_border & (dist_from_click > 35)
+    very_far = dist_from_click > (0.80 * diag)
 
+    mask = np.full((h, w), cv2.GC_PR_BGD, dtype=np.uint8)
+    mask[dist_from_click <= R_focus] = cv2.GC_PR_FGD
     mask[safe_bg | very_far] = cv2.GC_BGD
-    mask[dist_from_click <= 45] = cv2.GC_PR_FGD
     cv2.circle(mask, (click_x, click_y), max(marker_radius, 6), cv2.GC_FGD, -1)
 
     bgdModel = np.zeros((1, 65), np.float64)
@@ -313,7 +312,7 @@ def _slic_click_engine(
     if n_cc > 0:
         click_lbl = labeled_cc[click_y, click_x]
         if click_lbl == 0:
-            patch = labeled_cc[max(0, click_y - 4):min(h, click_y + 5), max(0, click_x - 4):min(w, click_x + 5)]
+            patch = labeled_cc[max(0, click_y - 5):min(h, click_y + 6), max(0, click_x - 5):min(w, click_x + 6)]
             valid = patch[patch > 0]
             if len(valid) > 0:
                 click_lbl = int(np.bincount(valid).argmax())
@@ -321,7 +320,7 @@ def _slic_click_engine(
         if click_lbl > 0:
             main_comp = (labeled_cc == click_lbl)
             dist_to_main = ndimage.distance_transform_edt(~main_comp)
-            clean_fg = (fg_closed == 1) & (dist_to_main <= 12)
+            clean_fg = (fg_closed == 1) & (dist_to_main <= 16)
         else:
             clean_fg = (fg_closed == 1)
     else:
