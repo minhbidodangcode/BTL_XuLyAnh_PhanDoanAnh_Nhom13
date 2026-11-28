@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "filename": "01_giay_the_thao.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\01_giay_the_thao.jpg",
+    "name_vi": "Giày thể thao (Running Sneaker)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 2,
+    "filename": "02_giay_da_oxford.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\02_giay_da_oxford.jpg",
+    "name_vi": "Giày da nam công sở (Oxford Shoes)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 361",
+    "width": 640,
+    "height": 361,
+    "suggested_click": [
+      320,
+      180
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 3,
+    "filename": "03_dong_ho_deo_tay.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\03_dong_ho_deo_tay.jpg",
+    "name_vi": "Đồng hồ đeo tay cổ điển (Analog Watch)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 959",
+    "width": 640,
+    "height": 959,
+    "suggested_click": [
+      320,
+      479
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 4,
+    "filename": "04_dong_ho_thong_minh.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\04_dong_ho_thong_minh.jpg",
+    "name_vi": "Đồng hồ thông minh (Smartwatch)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 465",
+    "width": 640,
+    "height": 465,
+    "suggested_click": [
+      320,
+      232
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 5,
+    "filename": "05_tui_xach_da.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\05_tui_xach_da.jpg",
+    "name_vi": "Túi xách nữ da bò (Leather Handbag)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 6,
+    "filename": "06_ba_lo_du_lich.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\06_ba_lo_du_lich.jpg",
+    "name_vi": "Ba lô du lịch (Travel Backpack)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 7,
+    "filename": "07_kinh_ram_thoi_trang.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\07_kinh_ram_thoi_trang.jpg",
+    "name_vi": "Kính râm thời trang (Sunglasses)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 640",
+    "width": 640,
+    "height": 640,
+    "suggested_click": [
+      320,
+      320
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 8,
+    "filename": "08_mu_luoi_trai.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\08_mu_luoi_trai.jpg",
+    "name_vi": "Mũ lưỡi trai (Baseball Cap)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 851",
+    "width": 640,
+    "height": 851,
+    "suggested_click": [
+      320,
+      425
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 9,
+    "filename": "09_mu_len_mua_dong.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\09_mu_len_mua_dong.jpg",
+    "name_vi": "Mũ len mùa đông (Beanie Cap)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 10,
+    "filename": "10_vi_da_nam.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\10_vi_da_nam.jpg",
+    "name_vi": "Ví da nam gấp đôi (Bifold Wallet)",
+    "category": "Thời trang & Phụ kiện",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 11,
+    "filename": "11_coc_ca_phe_su.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\11_coc_ca_phe_su.jpg",
+    "name_vi": "Cốc cà phê gốm sứ (Ceramic Mug)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 12,
+    "filename": "12_coc_thuy_tinh.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\12_coc_thuy_tinh.jpg",
+    "name_vi": "Chai nước khoáng trong suốt trên sàn (Clear Water Bottle)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 13,
+    "filename": "13_binh_giu_nhiet_inox.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\13_binh_giu_nhiet_inox.jpg",
+    "name_vi": "Bình giữ nhiệt kim loại (Thermos Bottle)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 14,
+    "filename": "14_am_tra_gom_su.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\14_am_tra_gom_su.jpg",
+    "name_vi": "Các thìa đựng trà thảo mộc (Spoons with Herbal Tea)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 15,
+    "filename": "15_dia_su_trang.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\15_dia_su_trang.jpg",
+    "name_vi": "Đĩa ăn sứ trắng tròn (Dinner Plate)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 16,
+    "filename": "16_bat_an_com.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\16_bat_an_com.jpg",
+    "name_vi": "Bát ăn cơm gốm sứ (Ceramic Bowl)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 17,
+    "filename": "17_chai_ruou_vang.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\17_chai_ruou_vang.jpg",
+    "name_vi": "Chai rượu vang đỏ (Wine Bottle)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 18,
+    "filename": "18_lo_hoa_gom.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\18_lo_hoa_gom.jpg",
+    "name_vi": "Lọ hoa gốm thủ công (Decorative Vase)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 19,
+    "filename": "19_noi_inox_nau_an.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\19_noi_inox_nau_an.jpg",
+    "name_vi": "Lớp học nấu ăn trong gian bếp (Chefs Cooking in Kitchen)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 20,
+    "filename": "20_bo_dao_nia.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\20_bo_dao_nia.jpg",
+    "name_vi": "Bộ dao nĩa kim loại (Cutlery Set)",
+    "category": "Gia dụng & Bàn ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 21,
+    "filename": "21_chai_nuoc_hoa.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\21_chai_nuoc_hoa.jpg",
+    "name_vi": "Chai nước hoa cao cấp (Perfume Bottle)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 22,
+    "filename": "22_thoi_son_moi.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\22_thoi_son_moi.jpg",
+    "name_vi": "Thỏi son môi đỏ (Red Lipstick)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 896",
+    "width": 640,
+    "height": 896,
+    "suggested_click": [
+      320,
+      448
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 23,
+    "filename": "23_hop_phan_trang_diem.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\23_hop_phan_trang_diem.jpg",
+    "name_vi": "Cô gái vuốt mái tóc uốn lượn sóng (Woman with Wavy Hair)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 24,
+    "filename": "24_tuyp_kem_duong.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\24_tuyp_kem_duong.jpg",
+    "name_vi": "Tuýp kem dưỡng ẩm (Skincare Lotion Tube)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 25,
+    "filename": "25_lo_kem_mat.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\25_lo_kem_mat.jpg",
+    "name_vi": "Bộ mỹ phẩm và kem dưỡng da (Skincare & Cosmetics Set)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 853",
+    "width": 640,
+    "height": 853,
+    "suggested_click": [
+      320,
+      426
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 26,
+    "filename": "26_chai_dau_goi.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\26_chai_dau_goi.jpg",
+    "name_vi": "Chai dầu gội thảo mộc dưỡng tóc (Herbal Shampoo Bottle)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 27,
+    "filename": "27_ban_chai_dien.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\27_ban_chai_dien.jpg",
+    "name_vi": "Bàn chải đánh răng điện (Electric Toothbrush)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 640",
+    "width": 640,
+    "height": 640,
+    "suggested_click": [
+      320,
+      320
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 28,
+    "filename": "28_may_say_toc.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\28_may_say_toc.jpg",
+    "name_vi": "Máy sấy tóc cầm tay (Hair Dryer)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 768",
+    "width": 640,
+    "height": 768,
+    "suggested_click": [
+      320,
+      384
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 29,
+    "filename": "29_keo_cat_toc.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\29_keo_cat_toc.jpg",
+    "name_vi": "Bộ dụng cụ cắt tóc barber chuyên nghiệp (Barber Toolkit)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 512",
+    "width": 640,
+    "height": 512,
+    "suggested_click": [
+      320,
+      256
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 30,
+    "filename": "30_binh_xit_khoang.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\30_binh_xit_khoang.jpg",
+    "name_vi": "Các vỉ thuốc viên nén và viên nang (Medicine Blister Packs)",
+    "category": "Mỹ phẩm & Chăm sóc cá nhân",
+    "dimensions": "640 x 448",
+    "width": 640,
+    "height": 448,
+    "suggested_click": [
+      320,
+      224
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 31,
+    "filename": "31_dien_thoai_thong_minh.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\31_dien_thoai_thong_minh.jpg",
+    "name_vi": "Điện thoại thông minh (Smartphone)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 640",
+    "width": 640,
+    "height": 640,
+    "suggested_click": [
+      320,
+      320
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 32,
+    "filename": "32_tai_nghe_trum_dau.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\32_tai_nghe_trum_dau.jpg",
+    "name_vi": "Tai nghe trùm đầu (Over-ear Headphones)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 33,
+    "filename": "33_hop_tai_nghe_earbuds.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\33_hop_tai_nghe_earbuds.jpg",
+    "name_vi": "Hộp tai nghe không dây (Wireless Earbuds)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 360",
+    "width": 640,
+    "height": 360,
+    "suggested_click": [
+      320,
+      180
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 34,
+    "filename": "34_chuot_may_tinh.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\34_chuot_may_tinh.jpg",
+    "name_vi": "Chuột máy tính công thái học (Computer Mouse)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 428",
+    "width": 640,
+    "height": 428,
+    "suggested_click": [
+      320,
+      214
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 35,
+    "filename": "35_ban_phim_co.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\35_ban_phim_co.jpg",
+    "name_vi": "Bàn phím không dây siêu mỏng (Ultra-slim Wireless Keyboard)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 429",
+    "width": 640,
+    "height": 429,
+    "suggested_click": [
+      320,
+      214
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 36,
+    "filename": "36_may_anh_dslr.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\36_may_anh_dslr.jpg",
+    "name_vi": "Máy ảnh chuyên nghiệp DSLR (Camera Body)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 800",
+    "width": 640,
+    "height": 800,
+    "suggested_click": [
+      320,
+      400
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 37,
+    "filename": "37_ong_kinh_may_anh.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\37_ong_kinh_may_anh.jpg",
+    "name_vi": "Ống kính quang học máy ảnh (Camera Lens)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 800",
+    "width": 640,
+    "height": 800,
+    "suggested_click": [
+      320,
+      400
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 38,
+    "filename": "38_loa_bluetooth.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\38_loa_bluetooth.jpg",
+    "name_vi": "Loa di động không dây (Bluetooth Speaker)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 39,
+    "filename": "39_tay_cam_choi_game.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\39_tay_cam_choi_game.jpg",
+    "name_vi": "Tay cầm chơi game Console (Gamepad Controller)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 40,
+    "filename": "40_o_cung_di_dong.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\40_o_cung_di_dong.jpg",
+    "name_vi": "Bên trong thùng máy tính PC Gaming RGB (RGB Gaming PC Interior)",
+    "category": "Công nghệ & Điện tử",
+    "dimensions": "640 x 853",
+    "width": 640,
+    "height": 853,
+    "suggested_click": [
+      320,
+      426
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 41,
+    "filename": "41_qua_tao_do.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\41_qua_tao_do.jpg",
+    "name_vi": "Quả táo đỏ tươi (Fresh Red Apple)",
+    "category": "Thực phẩm & Đồ ăn",
+    "dimensions": "640 x 480",
+    "width": 640,
+    "height": 480,
+    "suggested_click": [
+      320,
+      240
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 42,
+    "filename": "42_qua_chuoi_vang.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\42_qua_chuoi_vang.jpg",
+    "name_vi": "Quả chuối vàng chín (Ripe Yellow Banana)",
+    "category": "Thực phẩm & Đồ ăn",
+    "dimensions": "640 x 640",
+    "width": 640,
+    "height": 640,
+    "suggested_click": [
+      320,
+      320
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 43,
+    "filename": "43_qua_cam_sanh.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\43_qua_cam_sanh.jpg",
+    "name_vi": "Quả cam mọng nước (Fresh Sweet Orange)",
+    "category": "Thực phẩm & Đồ ăn",
+    "dimensions": "640 x 853",
+    "width": 640,
+    "height": 853,
+    "suggested_click": [
+      320,
+      426
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 44,
+    "filename": "44_qua_bo_sap.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\44_qua_bo_sap.jpg",
+    "name_vi": "Quả bơ sáp cắt đôi (Fresh Avocado)",
+    "category": "Thực phẩm & Đồ ăn",
+    "dimensions": "640 x 480",
+    "width": 640,
+    "height": 480,
+    "suggested_click": [
+      320,
+      240
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 45,
+    "filename": "45_lon_nuoc_ngot.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\45_lon_nuoc_ngot.jpg",
+    "name_vi": "Lon nước ngọt kim loại (Soda Drink Can)",
+    "category": "Thực phẩm & Đồ ăn",
+    "dimensions": "640 x 427",
+    "width": 640,
+    "height": 427,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 46,
+    "filename": "46_hop_sua_tuoi.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\46_hop_sua_tuoi.jpg",
+    "name_vi": "Rót sữa tươi từ bình vào ly (Pouring Fresh Milk into Glass)",
+    "category": "Thực phẩm & Đời sống",
+    "dimensions": "640 x 960",
+    "width": 640,
+    "height": 960,
+    "suggested_click": [
+      320,
+      480
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 47,
+    "filename": "47_banh_mi_sandwich.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\47_banh_mi_sandwich.jpg",
+    "name_vi": "Bánh mì kẹp tươi ngon (Fresh Sandwich)",
+    "category": "Thực phẩm & Đồ ăn",
+    "dimensions": "640 x 425",
+    "width": 640,
+    "height": 425,
+    "suggested_click": [
+      320,
+      212
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 48,
+    "filename": "48_chau_cay_sen_da.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\48_chau_cay_sen_da.jpg",
+    "name_vi": "Chậu cây sen đá mini (Potted Succulent)",
+    "category": "Văn phòng & Decor",
+    "dimensions": "640 x 426",
+    "width": 640,
+    "height": 426,
+    "suggested_click": [
+      320,
+      213
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 49,
+    "filename": "49_so_tay_bia_da.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\49_so_tay_bia_da.jpg",
+    "name_vi": "Cuốn sách mở cùng tách cà phê và kính (Open Book with Coffee & Glasses)",
+    "category": "Văn phòng & Decor",
+    "dimensions": "640 x 480",
+    "width": 640,
+    "height": 480,
+    "suggested_click": [
+      320,
+      240
+    ],
+    "source": "authentic_photograph_unsplash"
+  },
+  {
+    "id": 50,
+    "filename": "50_but_may_kim_loai.jpg",
+    "filepath": "D:\\Xu_Ly_Anh\\data\\real_queries\\50_but_may_kim_loai.jpg",
+    "name_vi": "Bút máy kim loại cao cấp (Fountain Pen)",
+    "category": "Văn phòng & Decor",
+    "dimensions": "640 x 992",
+    "width": 640,
+    "height": 992,
+    "suggested_click": [
+      320,
+      496
+    ],
+    "source": "authentic_photograph_unsplash"
+  }
+]

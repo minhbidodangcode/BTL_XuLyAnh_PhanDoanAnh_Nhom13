@@ -1,0 +1,259 @@
+=== Document: D:\Xu_Ly_Anh\BaoCao\hướng dẫn viết báo cáo BTL XLA_12_11.docx ===
+P[0] (Normal): HƯỚNG DẪN BÁO CÁO BTL XỬ LÝ ẢNH
+P[1] (List Paragraph): Định dạng của mẫu theo mục 6.1 của hướng dẫn bài tập lớn: khổ A4, Times New Roman cỡ 13, giãn dòng 1,3; lề trên, dưới 2 cm, lề trái 3 cm, lề phải 2 cm. Không thay đổi các thiết lập này.
+P[2] (List Paragraph): Thay nội dung trong ngoặc vuông [...] bằng nội dung của nhóm. Xóa toàn bộ các đoạn hướng dẫn chữ nghiêng màu xanh trước khi nộp.
+P[3] (List Paragraph): Thêm mục mới: dùng kiểu Heading 2 (mục cấp 2) và Heading 3 (mục cấp 3) để số mục được đánh tự động và hiện trong mục lục.
+P[4] (List Paragraph): Thêm hình, bảng, công thức: sao chép dòng tên hình, tên bảng hoặc dòng công thức mẫu trong cùng chương rồi sửa nội dung. Số thứ tự trong chương được đánh tự động (Hình 2.1, Hình 2.2...); khi chép sang chương khác, sửa số chương đứng trước dấu chấm. Tên bảng đặt trên bảng, tên hình đặt dưới hình.
+P[5] (List Paragraph): Trước khi xuất PDF: mở file bằng Microsoft Word, nhấn Ctrl+A rồi F9 để cập nhật mục lục, danh mục hình, danh mục bảng và số thứ tự. Nếu Word hỏi có cập nhật toàn bộ bảng mục lục không, chọn cập nhật toàn bộ. LibreOffice và Google Docs không tự đánh lại số thứ tự hình, bảng theo từng chương.
+P[6] (List Paragraph): Số trang: trang bìa và trang phụ bìa không đánh số; phần đầu (Lời cam đoan đến Danh mục từ viết tắt) đánh số i, ii, iii; nội dung chính đánh số 1, 2, 3 từ Chương 1.
+P[7] (List Paragraph): Đặt tên file theo mục 6.4 của hướng dẫn và nộp cả bản .docx và .pdf.
+P[8] (List Paragraph): Mẫu này theo cấu trúc trình bày theo pipeline (Phương pháp 1). Nhóm làm đề tài nâng cao ở mục 5 của hướng dẫn trình bày theo cấu trúc báo cáo nghiên cứu (Phương pháp 2), có thể dùng mẫu báo cáo của học phần Xử lý ảnh nâng cao làm khung chương.
+P[9] (Normal): GIỚI HẠN SỐ TRANG
+P[10] (List Paragraph): Nội dung chính (từ Chương 1 đến hết phần Kết luận) từ 20 đến 35 trang. Không tính trang bìa, phần đầu (Lời cam đoan đến Danh mục từ viết tắt), Tài liệu tham khảo và Phụ lục.
+P[11] (List Paragraph): Không vượt quá 35 trang nội dung chính. Phần vượt quá chuyển sang Phụ lục hoặc rút gọn; không thu nhỏ cỡ chữ, khoảng cách dòng hay lề để đủ số trang.
+P[12] (List Paragraph): Lời mở đầu không quá 1 trang. Phụ lục không quá 10 trang, không tính các biên bản họp nhóm.
+P[13] (List Paragraph): Tài liệu tham khảo tối thiểu 3 tài liệu, trong đó ít nhất 1 bài báo khoa học.
+P[14] (List Paragraph): Hình và bảng tính vào số trang. Mỗi hình, bảng phải được nhắc đến và nhận xét trong nội dung; không chèn hình chỉ để tăng số trang.
+P[15] (Normal): Số trang gợi ý cho từng chương
+P[17] (Normal): TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI
+P[18] (Normal): KHOA CÔNG NGHỆ THÔNG TIN
+P[19] (Normal): ———————
+P[20] (Normal): [Logo Trường]
+P[21] (Normal): BÁO CÁO BÀI TẬP LỚN
+P[22] (Normal): HỌC PHẦN: XỬ LÝ ẢNH
+P[23] (Normal): ĐỀ TÀI:
+P[24] (Normal): [TÊN ĐỀ TÀI VIẾT IN HOA, ĐÚNG NHƯ TRONG DANH MỤC ĐỀ TÀI]
+P[25] (Normal): Giảng viên hướng dẫn:	[Học hàm, học vị, họ và tên]
+P[26] (Normal): Lớp học phần:	[Mã lớp học phần]
+P[27] (Normal): Nhóm:	[Số thứ tự nhóm]
+P[31] (Normal): Hà Nội, tháng [..] năm 20[..]
+P[33] (Normal): TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI
+P[34] (Normal): KHOA CÔNG NGHỆ THÔNG TIN
+P[35] (Normal): ———————
+P[36] (Normal): [Logo Trường]
+P[37] (Normal): BÁO CÁO BÀI TẬP LỚN
+P[38] (Normal): HỌC PHẦN: XỬ LÝ ẢNH
+P[39] (Normal): ĐỀ TÀI:
+P[40] (Normal): [TÊN ĐỀ TÀI VIẾT IN HOA, ĐÚNG NHƯ TRONG DANH MỤC ĐỀ TÀI]
+P[41] (Normal): Giảng viên hướng dẫn:	[Học hàm, học vị, họ và tên]
+P[42] (Normal): Lớp học phần:	[Mã lớp học phần]
+P[43] (Normal): Nhóm:	[Số thứ tự nhóm]
+P[47] (Normal): Hà Nội, tháng [..] năm 20[..]
+P[49] (Normal): LỜI CAM ĐOAN
+P[50] (Normal): Nhóm chúng em xin cam đoan báo cáo bài tập lớn học phần Xử lý ảnh với đề tài "[Tên đề tài]" là kết quả làm việc của các thành viên trong nhóm dưới sự hướng dẫn của [học hàm, học vị, họ và tên giảng viên].
+P[51] (Normal): Các số liệu và kết quả trong báo cáo do nhóm tự thực hiện, không sao chép của nhóm khác. Tài liệu, mã nguồn, bộ dữ liệu và mô hình của tác giả khác đều được trích dẫn tại vị trí sử dụng và liệt kê trong mục Tài liệu tham khảo. Phần sử dụng công cụ AI được khai báo tại Phụ lục C.
+P[52] (Normal): Nhóm xin chịu trách nhiệm về nội dung cam đoan này.
+P[53] (Normal): Hà Nội, ngày [..] tháng [..] năm 20[..]
+P[54] (Heading 1): LỜI MỞ ĐẦU
+P[55] (Normal): [Hướng dẫn: Không quá 1 trang. Trình bày bối cảnh và lý do chọn đề tài, mục tiêu, kết quả chính đạt được (có số liệu) và bố cục các chương. Có thể thêm lời cảm ơn ở cuối phần này.]
+P[56] (Normal): [Nội dung lời mở đầu]
+P[57] (Normal): MỤC LỤC
+P[58] (Normal): DANH MỤC HÌNH VẼ
+P[59] (Normal): DANH MỤC BẢNG BIỂU
+P[60] (Normal): DANH MỤC TỪ VIẾT TẮT
+P[61] (Normal): [Hướng dẫn: Liệt kê theo thứ tự chữ cái. Thay các dòng ví dụ bằng các từ viết tắt thực tế dùng trong báo cáo.]
+P[63] (Heading 1): – TỔNG QUAN BÀI TOÁN
+P[64] (Normal): [Độ dài: 3–5 trang. Chương này cho người đọc biết nhóm giải quyết bài toán gì, cho ai, đến mức nào và bằng những chức năng nào. Tiêu chí chấm liên quan: thành phần 1 trong bảng tiêu chí điểm báo cáo của hướng dẫn bài tập lớn.]
+P[65] (Heading 2): Lý do chọn đề tài và bối cảnh thực tế
+P[66] (Normal): [Hướng dẫn (khoảng 1 trang): Mô tả bài toán thực tế tại Việt Nam mà đề tài giải quyết: hiện nay bài toán được làm thủ công hay bằng công cụ nào, khó khăn ở đâu, ai sử dụng kết quả. Có ít nhất 1 số liệu hoặc nguồn dẫn chứng (bài báo, báo cáo, số liệu thống kê). Không viết các câu chung chung về tầm quan trọng của xử lý ảnh.]
+P[67] (Normal): [Nội dung]
+P[68] (Heading 2): Mục tiêu và phạm vi
+P[69] (Normal): [Hướng dẫn (0,5–1 trang): Nêu 2–4 mục tiêu cụ thể, đo được, ví dụ: “sai số đếm dưới 5% trên 30 ảnh thử nghiệm”, “PSNR tăng ít nhất 2 dB so với ảnh gốc”. Nêu rõ phạm vi: loại ảnh, độ phân giải, điều kiện chụp (ánh sáng, góc chụp), số lượng ảnh và những trường hợp đề tài không xử lý. Các mục tiêu này sẽ được đối chiếu lại ở phần Kết luận.]
+P[70] (Normal): [Nội dung]
+P[71] (Heading 2): Chức năng bắt buộc và hướng mở rộng
+P[72] (Normal): [Hướng dẫn (khoảng 1 trang): Liệt kê 4 chức năng bắt buộc theo khung chung ở mục 4 của hướng dẫn bài tập lớn, ghi rõ 2 thuật toán tự cài đặt và người phụ trách. Tên thuật toán phải khớp với danh mục đề tài đã đăng ký. Hướng mở rộng nhóm đã chọn (nếu có) ghi ở dòng cuối; nếu không làm hướng mở rộng thì xóa dòng này.]
+P[73] (Normal): Bảng 1.1. Chức năng bắt buộc của đề tài
+P[75] (Heading 2): Bố cục báo cáo
+P[76] (Normal): [Hướng dẫn (không quá 0,5 trang): Tóm tắt nội dung của từng chương trong 1–2 câu.]
+P[77] (Normal): [Nội dung]
+P[78] (Heading 1): – DỮ LIỆU VÀ CƠ SỞ LÝ THUYẾT
+P[79] (Normal): [Độ dài: 6–9 trang. Chương này mô tả dữ liệu nhóm dùng và kiến thức cần để hiểu pipeline ở Chương 3. Tiêu chí chấm liên quan: thành phần 1 và 2 trong bảng tiêu chí điểm báo cáo của hướng dẫn bài tập lớn.]
+P[80] (Heading 2): Dữ liệu ảnh
+P[81] (Normal): [Hướng dẫn (1,5–2 trang): Mô tả nguồn ảnh, số lượng, kích thước, định dạng, điều kiện chụp, đặc điểm nhiễu và giấy phép sử dụng. Mô tả cách tạo kết quả tham chiếu (ground truth): ai gán nhãn, bằng công cụ gì, theo quy tắc nào, mất bao lâu. Nêu cách chia ảnh dùng để chọn tham số và ảnh dùng để đánh giá. Minh họa 4–6 ảnh tiêu biểu, trong đó có ảnh khó.]
+P[82] (Normal): Bảng 2.1. Thống kê bộ dữ liệu thực nghiệm
+P[85] (Normal): [Chèn một số ảnh tiêu biểu của bộ dữ liệu]
+P[87] (Normal): Hình 2.1. Một số ảnh tiêu biểu trong bộ dữ liệu
+P[88] (Heading 2): Cơ sở lý thuyết
+P[89] (Normal): [Hướng dẫn (4–6 trang): Mỗi kỹ thuật dùng trong pipeline trình bày thành một mục con, mỗi mục khoảng 1–1,5 trang, gồm: nguyên lý; công thức có đánh số và giải thích ký hiệu; ý nghĩa và ảnh hưởng của từng tham số; ưu, nhược điểm và trường hợp áp dụng. Có thể kèm một ví dụ tính tay trên ma trận nhỏ (ví dụ 5×5). Chỉ trình bày kỹ thuật nhóm đã sử dụng; không chép lại toàn bộ giáo trình.]
+P[90] (Heading 3): [Tên kỹ thuật thứ nhất]
+P[91] (Normal): [Nội dung]
+P[92] (Heading 3): [Tên kỹ thuật thứ hai]
+P[93] (Normal): [Nội dung]
+P[94] (Heading 2): Độ đo đánh giá
+P[95] (Normal): [Hướng dẫn (0,5–1 trang): Định nghĩa từng độ đo bằng công thức, nêu miền giá trị và giá trị càng lớn hay càng nhỏ càng tốt. Giải thích vì sao độ đo đó phù hợp với bài toán.]
+P[96] (Normal): Chất lượng ảnh sau xử lý được đánh giá bằng tỉ số tín hiệu cực đại trên nhiễu:
+P[97] (Normal): (2.1)
+P[98] (Normal): trong đó MSE là sai số bình phương trung bình giữa ảnh tham chiếu và ảnh kết quả, 255 là giá trị cực đại của điểm ảnh 8 bit. [Thay bằng độ đo nhóm sử dụng.]
+P[99] (Normal): [Hướng dẫn: Mỗi công thức đặt trên một dòng riêng, số thứ tự đặt sát lề phải theo dạng (chương.số thứ tự). Sao chép dòng công thức mẫu để giữ cách đánh số tự động. Giải thích đầy đủ các ký hiệu ngay sau công thức và trích dẫn nguồn của công thức.]
+P[100] (Heading 1): – THIẾT KẾ VÀ CÀI ĐẶT PIPELINE
+P[101] (Normal): [Độ dài: 6–10 trang. Chương này trình bày nhóm đã xây dựng hệ thống như thế nào, đủ chi tiết để người khác cài đặt lại được. Tiêu chí chấm liên quan: thành phần 2 và 3 trong bảng tiêu chí điểm báo cáo của hướng dẫn bài tập lớn.]
+P[102] (Heading 2): Sơ đồ pipeline
+P[103] (Normal): [Hướng dẫn (0,5–1 trang): Vẽ sơ đồ khối từ thu nhận ảnh đến đánh giá kết quả, ghi tên thuật toán trên từng khối. Sơ đồ phải khớp với mã nguồn thực tế; giảng viên sẽ đối chiếu khi vấn đáp.]
+P[105] (Normal): [Chèn sơ đồ pipeline]
+P[107] (Normal): Hình 3.1. Sơ đồ pipeline xử lý của hệ thống
+P[108] (Heading 2): Mô tả chi tiết từng bước
+P[109] (Normal): [Hướng dẫn (2–3 trang): Điền bảng dưới đây, sau đó giải thích cho từng bước: vì sao chọn thuật toán này mà không chọn thuật toán khác đã học; giá trị tham số được chọn bằng cách nào (thử nghiệm trên tập chọn tham số, theo tài liệu, theo đặc điểm ảnh). Ghi rõ kiểu dữ liệu (uint8, float) và miền giá trị ở đầu vào, đầu ra của mỗi bước.]
+P[110] (Normal): Bảng 3.1. Đầu vào, thuật toán, tham số và đầu ra của từng bước
+P[112] (Heading 2): Cài đặt thuật toán tự xây dựng
+P[113] (Normal): [Hướng dẫn (2–3 trang): Với mỗi thuật toán tự cài đặt: trình bày mã giả (không quá 20 dòng), chỉ ra dòng mã tương ứng với từng công thức ở Chương 2, nêu cách xử lý biên ảnh, tràn số, kiểu dữ liệu. Đối chiếu kết quả với hàm thư viện trên cùng ảnh và giải thích nếu có sai khác. Không dán mã nguồn dài vào báo cáo; mã nguồn đầy đủ để trong repository.]
+P[114] (Normal): Thuật toán 1: [Tên thuật toán]
+P[115] (Normal): Đầu vào: [...]
+P[116] (Normal): Đầu ra: [...]
+P[117] (Normal): 1. [...]
+P[118] (Normal): 2. [...]
+P[119] (Normal): 3. Trả về [...]
+P[120] (Normal): Bảng 3.2. Đối chiếu thuật toán tự cài đặt với hàm thư viện
+P[122] (Heading 2): Kết quả trung gian
+P[123] (Normal): [Hướng dẫn (1–2 trang): Chọn 1–2 ảnh đầu vào, trình bày ảnh sau từng bước của pipeline đặt cạnh nhau cùng tỉ lệ, ghi tham số dưới mỗi ảnh. Nhận xét ngắn về tác dụng của từng bước.]
+P[125] (Normal): [Chèn ảnh đầu vào và ảnh sau từng bước, cùng tỉ lệ]
+P[127] (Normal): Hình 3.2. Kết quả trung gian của pipeline trên ảnh [tên ảnh]
+P[128] (Heading 1): – THỰC NGHIỆM VÀ ĐÁNH GIÁ
+P[129] (Normal): [Độ dài: 4–9 trang. Chương này chứng minh bằng số liệu hệ thống đạt hay chưa đạt mục tiêu ở mục 1.2 và giải thích nguyên nhân. Tiêu chí chấm liên quan: thành phần 4 trong bảng tiêu chí điểm báo cáo của hướng dẫn bài tập lớn.]
+P[130] (Heading 2): Thiết kế thực nghiệm
+P[131] (Normal): [Hướng dẫn (0,5–1 trang): Nêu môi trường chạy (cấu hình máy, hệ điều hành, phiên bản Python và thư viện), số ảnh dùng để chọn tham số và số ảnh dùng để đánh giá (không trùng nhau), các phương pháp và bộ tham số được so sánh (ít nhất 2), cách tính từng độ đo.]
+P[132] (Normal): [Nội dung]
+P[133] (Heading 2): Kết quả định lượng
+P[134] (Normal): [Hướng dẫn (1–2 trang): Trình bày kết quả trung bình trên toàn bộ ảnh đánh giá, kèm độ lệch chuẩn hoặc giá trị nhỏ nhất, lớn nhất. Số liệu trong bảng phải chạy lại được từ mã nguồn (ghi lệnh chạy ở Phụ lục D). Có thể thêm biểu đồ; biểu đồ phải có tên trục và đơn vị.]
+P[135] (Normal): Bảng 4.1. Kết quả đánh giá trên tập ảnh thử nghiệm
+P[137] (Heading 2): So sánh phương pháp và tham số
+P[138] (Normal): [Hướng dẫn (1–2 trang): Nhận xét dựa trên số liệu: phương pháp nào tốt hơn, tốt hơn bao nhiêu, trong điều kiện nào. Kèm ảnh kết quả của các phương pháp trên cùng ảnh đầu vào. Khi khảo sát tham số, vẽ đồ thị độ đo theo giá trị tham số.]
+P[139] (Normal): [Nội dung]
+P[140] (Heading 2): Phân tích trường hợp thất bại
+P[141] (Normal): [Hướng dẫn (1–2 trang): Chọn ít nhất 3 ảnh cho kết quả sai. Với mỗi ảnh: trình bày ảnh đầu vào, kết quả và kết quả tham chiếu; chỉ ra bước gây lỗi, nguyên nhân và cách khắc phục có thể. Không bỏ qua các trường hợp này.]
+P[142] (Normal): [Nội dung]
+P[143] (Heading 2): Hướng mở rộng đã thực hiện
+P[144] (Normal): [Hướng dẫn (0,5–1 trang): Mô tả hướng mở rộng và kết quả định lượng. Ghi “Không thực hiện” nếu nhóm không làm hướng mở rộng.]
+P[145] (Normal): [Nội dung]
+P[146] (Heading 1): KẾT LUẬN
+P[147] (Normal): [Độ dài: 1–2 trang. Phần này tổng kết kết quả, không lặp lại nội dung các chương. Tiêu chí chấm liên quan: thành phần 5 trong bảng tiêu chí điểm báo cáo của hướng dẫn bài tập lớn.]
+P[148] (Normal): [Hướng dẫn: Trình bày 3 phần: (1) kết quả đạt được, đối chiếu lần lượt với từng mục tiêu ở mục 1.2 kèm số liệu; (2) hạn chế và nguyên nhân; (3) 2–3 hướng phát triển cụ thể, khả thi.]
+P[149] (Normal): [Nội dung]
+P[150] (Heading 1): TÀI LIỆU THAM KHẢO
+P[151] (Normal): [Hướng dẫn: Tối thiểu 5 tài liệu, trong đó ít nhất 2 bài báo khoa học (tạp chí hoặc hội nghị). Trình bày theo chuẩn IEEE, đánh số theo thứ tự xuất hiện trong báo cáo. Mỗi tài liệu liệt kê ở đây phải được trích dẫn trong nội dung; không liệt kê tài liệu không dùng đến. Hạn chế trích dẫn blog, diễn đàn. Các dòng dưới đây là ví dụ định dạng cho sách, bài báo tạp chí, bài hội nghị, bộ dữ liệu và trang tài liệu thư viện.]
+P[152] (Normal): [1]	R. C. Gonzalez, R. E. Woods, Digital Image Processing, 4th ed. New York, NY, USA: Pearson, 2018.
+P[153] (Normal): [2]	[Tên tác giả], "[Tên bài báo]," [Tên tạp chí], vol. [..], no. [..], pp. [..]–[..], [năm].
+P[154] (Normal): [3]	[Tên tác giả], "[Tên bài báo]," in Proc. [Tên hội nghị], [năm], pp. [..]–[..].
+P[155] (Normal): [4]	[Tên bộ dữ liệu], [phiên bản]. [Đơn vị công bố]. [Online]. Available: [địa chỉ]. Truy cập ngày [..]/[..]/20[..].
+P[156] (Normal): [5]	OpenCV, "[Tên trang tài liệu]," OpenCV [phiên bản] documentation. [Online]. Available: [địa chỉ]. Truy cập ngày [..]/[..]/20[..].
+P[157] (Heading 1): PHỤ LỤC
+P[158] (Normal): [Hướng dẫn: Phụ lục không quá 10 trang, không tính các biên bản họp nhóm. Không đưa toàn bộ mã nguồn vào phụ lục; mã nguồn để trong repository.]
+P[159] (Heading 2): A. Bảng phân công công việc và tự đánh giá đóng góp
+P[160] (Normal): Bảng PL.1. Phân công công việc theo từng mốc
+P[162] (Normal): [Hướng dẫn: Mỗi thành viên chấm điểm đóng góp của các thành viên còn lại theo thang 10. Tỉ lệ đóng góp do cả nhóm thống nhất, tổng bằng 100%. Cột cuối do giảng viên ghi sau khi đối chiếu với lịch sử commit Git và biên bản họp.]
+P[163] (Normal): Bảng PL.2. Tự đánh giá đóng góp của các thành viên
+P[165] (Heading 2): B. Biên bản họp nhóm
+P[166] (Normal): [Hướng dẫn: Lập một biên bản cho mỗi buổi họp đầu và cuối mốc. Sao chép mẫu dưới đây cho từng buổi.]
+P[167] (Normal): BIÊN BẢN HỌP NHÓM SỐ [..]
+P[168] (Normal): Thời gian: [giờ, ngày/tháng/năm]. Hình thức: [trực tiếp tại ... / trực tuyến qua ...]
+P[169] (Normal): Thành phần tham dự: [họ tên các thành viên có mặt]. Vắng: [họ tên, lý do]
+P[170] (Normal): Nội dung: [kết quả của mốc trước, vấn đề phát sinh, nội dung thống nhất]
+P[171] (Normal): Bảng PL.3. Phân công sau buổi họp
+P[173] (Normal): Thư ký (ký, ghi rõ họ tên)		Trưởng nhóm (ký, ghi rõ họ tên)
+P[174] (Heading 2): C. Khai báo sử dụng công cụ AI
+P[175] (Normal): [Hướng dẫn: Khai báo mọi lần dùng công cụ AI (ChatGPT, Claude, GitHub Copilot...). Nếu không sử dụng, ghi “Nhóm không sử dụng công cụ AI”.]
+P[176] (Normal): Bảng PL.4. Khai báo sử dụng công cụ AI
+P[178] (Heading 2): D. Hướng dẫn cài đặt và chạy chương trình
+P[179] (Normal): Đường dẫn Git repository: [địa chỉ]. Đường dẫn tải dữ liệu: [địa chỉ].
+P[180] (Normal): git clone [địa chỉ repository]
+P[181] (Normal): cd [tên thư mục]
+P[182] (Normal): pip install -r requirements.txt
+P[183] (Normal): python [tệp chạy chính].py --input [thư mục ảnh] --output [thư mục kết quả]
+P[184] (Normal): [Hướng dẫn: Mô tả cấu trúc thư mục của repository và lệnh chạy lại từng bảng kết quả trong Chương 4.]
+
+--- Table 0 (7x3) ---
+Row 0: Chương | Số trang | Tiêu chí chấm liên quan
+Row 1: Chương 1 – Tổng quan bài toán | 3–5 | Thành phần 1 (5%)
+Row 2: Chương 2 – Dữ liệu và cơ sở lý thuyết | 6–9 | Thành phần 1, 2 (5% + 10%)
+Row 3: Chương 3 – Thiết kế và cài đặt pipeline | 6–10 | Thành phần 2, 3 (10% + 15%)
+Row 4: Chương 4 – Thực nghiệm và đánh giá | 4–9 | Thành phần 4 (10%)
+Row 5: Kết luận | 1–2 | Thành phần 5 (5%)
+Row 6: Cộng nội dung chính | 20–35 | 
+
+--- Table 1 (6x4) ---
+Row 0: STT | Họ và tên | Mã sinh viên | Lớp
+Row 1: 1 | [Họ và tên] (Trưởng nhóm) |  | 
+Row 2: 2 |  |  | 
+Row 3: 3 |  |  | 
+Row 4: 4 |  |  | 
+Row 5: 5 |  |  | 
+
+--- Table 2 (6x4) ---
+Row 0: STT | Họ và tên | Mã sinh viên | Lớp
+Row 1: 1 | [Họ và tên] (Trưởng nhóm) |  | 
+Row 2: 2 |  |  | 
+Row 3: 3 |  |  | 
+Row 4: 4 |  |  | 
+Row 5: 5 |  |  | 
+
+--- Table 3 (6x4) ---
+Row 0: STT | Họ và tên | Mã sinh viên | Chữ ký
+Row 1: 1 |  |  | 
+Row 2: 2 |  |  | 
+Row 3: 3 |  |  | 
+Row 4: 4 |  |  | 
+Row 5: 5 |  |  | 
+
+--- Table 4 (6x3) ---
+Row 0: Từ viết tắt | Tiếng Anh | Tiếng Việt
+Row 1: CLAHE | Contrast Limited Adaptive Histogram Equalization | Cân bằng histogram thích nghi có giới hạn độ tương phản
+Row 2: IoU | Intersection over Union | Tỉ lệ giao trên hợp
+Row 3: MSE | Mean Squared Error | Sai số bình phương trung bình
+Row 4: PSNR | Peak Signal-to-Noise Ratio | Tỉ số tín hiệu cực đại trên nhiễu
+Row 5: SSIM | Structural Similarity Index | Chỉ số tương đồng cấu trúc
+
+--- Table 5 (6x4) ---
+Row 0: STT | Chức năng | Kỹ thuật, thuật toán sử dụng | Người phụ trách
+Row 1: 1 | Tiền xử lý | [...] | [...]
+Row 2: 2 | Xử lý chính | [Thuật toán tự cài đặt thứ nhất] | [...]
+Row 3: 3 | Hậu xử lý và trích xuất kết quả | [Thuật toán tự cài đặt thứ hai] | [...]
+Row 4: 4 | Đo lường và đánh giá | [Độ đo sử dụng] | [...]
+Row 5: – | Hướng mở rộng (nếu có) | [...] | [...]
+
+--- Table 6 (3x5) ---
+Row 0: Nguồn dữ liệu | Số lượng ảnh | Kích thước | Định dạng | Giấy phép
+Row 1: [Ảnh nhóm tự chụp] | [...] | [...] | [...] | [...]
+Row 2: [Bộ dữ liệu công khai] | [...] | [...] | [...] | [...]
+
+--- Table 7 (5x5) ---
+Row 0: Bước | Đầu vào | Thuật toán | Tham số | Đầu ra
+Row 1: Tiền xử lý | [Ảnh RGB, kích thước, kiểu dữ liệu] | [...] | [...] | [...]
+Row 2: Xử lý chính | [...] | [...] | [...] | [...]
+Row 3: Hậu xử lý | [...] | [...] | [...] | [...]
+Row 4: Đo lường | [...] | [...] | [...] | [...]
+
+--- Table 8 (3x5) ---
+Row 0: Thuật toán | Hàm thư viện đối chiếu | Sai khác điểm ảnh (%) | Thời gian tự cài đặt (ms) | Thời gian thư viện (ms)
+Row 1: [Thuật toán thứ nhất] | [ví dụ: cv2.threshold] | [...] | [...] | [...]
+Row 2: [Thuật toán thứ hai] | [...] | [...] | [...] | [...]
+
+--- Table 9 (3x5) ---
+Row 0: Phương pháp | Tham số | [Độ đo 1] | [Độ đo 2] | Thời gian (ms/ảnh)
+Row 1: [Phương pháp 1] | [...] | [...] | [...] | [...]
+Row 2: [Phương pháp 2] | [...] | [...] | [...] | [...]
+
+--- Table 10 (6x6) ---
+Row 0: Thành viên | Mốc 1 | Mốc 2 | Mốc 3 | Mốc 4 | Mốc 5
+Row 1: [Họ tên] | [...] | [...] | [...] | [...] | [...]
+Row 2: [Họ tên] |  |  |  |  | 
+Row 3: [Họ tên] |  |  |  |  | 
+Row 4: [Họ tên] |  |  |  |  | 
+Row 5: [Họ tên] |  |  |  |  | 
+
+--- Table 11 (7x5) ---
+Row 0: Thành viên | Mã sinh viên | Điểm trung bình do thành viên khác chấm | Tỉ lệ đóng góp (%) | Hệ số đóng góp (giảng viên ghi)
+Row 1: [Họ tên] |  |  |  | 
+Row 2: [Họ tên] |  |  |  | 
+Row 3: [Họ tên] |  |  |  | 
+Row 4: [Họ tên] |  |  |  | 
+Row 5: [Họ tên] |  |  |  | 
+Row 6: Cộng |  |  | 100 | 
+
+--- Table 12 (3x3) ---
+Row 0: Công việc | Người thực hiện | Hạn hoàn thành
+Row 1: [...] | [...] | [...]
+Row 2: [...] | [...] | [...]
+
+--- Table 13 (3x4) ---
+Row 0: Công cụ (tên, phiên bản) | Phần được hỗ trợ (mục, tệp mã) | Nội dung hỗ trợ | Cách nhóm kiểm tra lại kết quả
+Row 1: [...] | [...] | [ví dụ: gợi ý mã, sửa lỗi, dịch thuật] | [...]
+Row 2: [...] | [...] | [...] | [...]

@@ -1,0 +1,109 @@
+=== Document: D:\Xu_Ly_Anh\BaoCao\BTL XLA.docx ===
+P[0] (Bìa): TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI
+P[1] (Bìa): KHOA CÔNG NGHỆ THÔNG TIN
+P[4] (Normal): BÁO CÁO BÀI TẬP LỚN
+P[6] (Bìa): HỌC PHẦN: XỬ LÝ ẢNH
+P[8] (Bìa): ĐỀ TÀI:
+P[9] (Bìa): PHÂN ĐOẠN ẢNH : K-MEANS, MEAN-SHIFT, WATERSHED
+P[15] (Body Text): Hà Nội,  tháng 11 năm 2026
+P[16] (Bìa): TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI
+P[17] (Bìa): KHOA CÔNG NGHỆ THÔNG TIN
+P[24] (Normal): BÁO CÁO BÀI TẬP LỚN
+P[26] (Bìa): HỌC PHẦN: XỬ LÝ ẢNH
+P[28] (Bìa): ĐỀ TÀI:
+P[29] (Bìa): PHÂN ĐOẠN ẢNH : K-MEANS, MEAN-SHIFT, WATERSHED
+P[34] (Normal): Hà Nội, 2026
+P[35] (PhuLuc): LỜI CAM ĐOAN
+P[36] (ChuThuong): Nhóm chúng em xin cam đoan báo cáo bài tập lớn học phần Xử lý ảnh với đề tài "Phân đoạn ảnh: K-Means, mean-shift, watershed" là kết quả làm việc của nhóm dưới sự hướng dẫn của TS. Cao Thị Luyên
+P[37] (ChuThuong): Các số liệu và kết quả trong báo cáo do nhóm tự thực hiện, không sao chép của nhóm khác. Tài liệu, mã nguồn, bộ dữ liệu và mô hình của tác giả khác đều được trích dẫn tại vị trí sử dụng và liệt kê trong mục Tài liệu tham khảo. Phần sử dụng công cụ AI được khai báo tại Phụ lục C.
+P[38] (ChuThuong): Nhóm xin chịu trách nhiệm về nội dung cam đoan này.
+P[39] (Normal): Hà Nội, ngày 19 tháng 11 năm 2026
+P[43] (PhuLuc): LỜI MỞ ĐẦU
+P[44] (ChuThuong): Trong lĩnh vực xử lý ảnh số và thiết kế đồ họa đa phương tiện, nhu cầu xóa phông, bóc tách chủ thể và thay đổi hậu cảnh đang trở nên vô cùng phổ biến nhằm phục vụ công tác biên tập hình ảnh nhanh chóng. Để tách biệt chính xác đối tượng khỏi nền phức tạp, phân đoạn ảnh (Image Segmentation) đóng vai trò là bước bản lề chuyển tiếp từ xử lý ảnh mức thấp sang hiểu cảnh quan mức cao. Thay vì phụ thuộc vào các mô hình học sâu (Deep Learning) đòi hỏi phần cứng GPU đắt đỏ và dữ liệu huấn luyện lớn, các phương pháp thị giác máy tính cổ điển vẫn giữ giá trị cốt lõi nhờ tính minh bạch toán học, không cần huấn luyện trước và vận hành mượt mà trên các thiết bị biên giới hạn tài nguyên.
+P[45] (ChuThuong): Trong các hướng tiếp cận không giám sát truyền thống, đề tài tập trung khai thác và kết hợp 4 kỹ thuật tiêu biểu: tiền xử lý tạo siêu điểm ảnh đồng nhất, bảo toàn biên bằng SLIC; họ phân cụm tối ưu hóa khoảng cách K-Means; họ dịch chuyển mật độ phi tham số Mean-Shift; và họ phân vùng dựa trên địa hình gradient Watershed. Đồng thời, hệ thống tự cài đặt thuần túy từ đầu các thuật toán lõi (K-Means và Two-pass Euclidean Distance Transform) để đối chứng sâu sắc về độ chính xác hình học và hiệu năng tính toán.
+P[46] (ChuThuong): Báo cáo Bài tập lớn này giải quyết bài toán phân đoạn ảnh đa vùng và phát triển ứng dụng trích xuất đối tượng tương tác 1 cú nhấp phục vụ tiền xử lý dữ liệu hình ảnh. Hệ thống đạt các kết quả định lượng nổi bật: chỉ số IoU trung bình đạt 0.842  0.031, hệ số Dice đạt 0.914  0.022 trên tập dữ liệu Weizmann; chỉ số PRI đạt 0.785, VI đạt 2.14 trên tập chuẩn BSDS500; cùng thời gian phản hồi ứng dụng demo đạt 1.15 giây/ảnh (500 x 500 px) trên CPU thông thường. Báo cáo được bố cục thành 5 chương chính cùng các phần phụ đính kèm:
+P[47] (ChuThuong): Chương 1: Tổng quan bài toán - Bối cảnh thực tiễn, phát biểu bài toán (Đầu vào - Đầu ra - Ràng buộc), mục tiêu định lượng và phân công chức năng.
+P[48] (ChuThuong): Chương 2: Dữ liệu và cơ sở lý thuyết - Bộ dữ liệu thực nghiệm, nền tảng toán học cho 4 thuật toán, ví dụ tính tay trên ma trận 4 x 4 và các độ đo đánh giá.
+P[49] (ChuThuong): Chương 3: Thiết kế và cài đặt pipeline - Sơ đồ hệ thống, quy trình xử lý, giả mã cài đặt NumPy, độ phức tạp toán học và kiểm chứng với thư viện chuẩn.
+P[50] (ChuThuong): Chương 4: Thực nghiệm và đánh giá - Kết quả định lượng trên BSDS500 và Weizmann, khảo sát siêu tham số, phân tích 3 trường hợp thất bại và đánh giá ứng dụng demo.
+P[51] (ChuThuong): Chương 5: Kết luận và hướng phát triển - Tổng kết kết quả đạt được, chỉ ra hạn chế kỹ thuật và đề xuất 3 hướng nghiên cứu mở rộng.
+P[52] (PhuLuc): MỤC LỤC
+P[54] (PhuLuc): DANH MỤC HÌNH VẼ
+P[56] (PhuLuc): DANH MỤC BẢNG BIỂU
+P[58] (PhuLuc): DANH MỤC TỪ VIẾT TẮT
+P[61] (Chuong): TỔNG QUAN BÀI TOÁN
+P[62] (Muc): Lý do chọn đề tài và bối cảnh thực tế
+P[63] (ChuThuong): Trong kỷ nguyên bùng nổ của thương mại điện tử (TMĐT) và chuyển đổi số tại Việt Nam, nhu cầu xử lý hình ảnh sản phẩm để đăng tải lên các sàn giao dịch trực tuyến (Shopee, Lazada, TikTok Shop) gia tăng đột biến[20]. Để đáp ứng tiêu chuẩn hiển thị chuyên nghiệp, hình ảnh sản phẩm bắt buộc phải được tách rời hoàn toàn khỏi phông nền chụp thực tế (studio background) để ghép vào nền trắng đồng nhất hoặc các poster quảng cáo[16][20]. Hiện nay, phần lớn các doanh nghiệp bán lẻ vừa và nhỏ (SMEs) vẫn phải thực hiện tác vụ này thủ công bằng phần mềm đồ họa (Photoshop Pen tool) hoặc sử dụng các công cụ xóa nền trực tuyến trả phí[20]. Việc xử lý thủ công tiêu tốn trung bình từ 3 đến 5 phút cho một bức ảnh, gây nghẽn cổ chai nghiêm trọng khi quy mô danh mục hàng hóa lên tới hàng nghìn sản phẩm[20].
+P[64] (ChuThuong): Về mặt kỹ thuật thị giác máy tính, việc tách nền tự động gặp phải nhiều thách thức lớn:
+P[65] (ChuThuong): Độ tương phản giữa sản phẩm và hậu cảnh trong điều kiện ánh sáng thực tế thường không đồng đều[40].
+P[66] (ChuThuong): Các chi tiết biên phức tạp (như góc cạnh bao bì, quai túi xách, bề mặt kim loại phản chiếu) dễ bị cắt phạm hoặc bỏ sót[16].
+P[67] (ChuThuong): Các thuật toán phân đoạn theo ngưỡng sáng hoặc phân cụm màu sắc thuần túy (K-means, Otsu) thường làm vỡ vụn sản phẩm hoặc dính liền sản phẩm với các bóng đổ của nền[8][41].
+P[68] (ChuThuong): Đề tài "Nghiên cứu so sánh các họ phân đoạn ảnh và superpixel: phân cụm, dịch chuyển mật độ, dựa trên vùng và ứng dụng tách nền ảnh sản phẩm tương tác 1-click" được lựa chọn nhằm giải quyết thấu đáo vấn đề thực tiễn trên[2]. Thông qua việc phân tích đối chiếu chuyên sâu ba họ phân đoạn và kỹ thuật superpixel, nhóm đề xuất giải pháp tích hợp Marker-Controlled Watershed: cho phép người dùng chỉ cần nhấp chuột một lần duy nhất vào thân sản phẩm để làm mầm (marker), hệ thống sẽ tự động khống chế bề mặt gradient và tách đường bao sản phẩm chính xác với thời gian phản hồi tức thì
+P[69] (Muc): Mục tiêu và phạm vi
+P[70] (ChuThuong): Đề tài tập trung xây dựng pipeline phân đoạn ảnh đa vùng và phát triển ứng dụng xóa phông tương tác một cú nhấp chuột (1-click background removal) dựa trên sự kết hợp giữa bốn kỹ thuật thị giác máy tính cổ điển gồm K-Means, Mean-Shift, Marker-controlled Watershed và SLIC, đồng thời tích hợp cơ chế tự động chọn số cụm tối ưu thông qua chỉ số Silhouette. Để làm cơ sở đánh giá khách quan trong Chương 4 và đối chiếu tại Chương 5, đề tài xác lập bốn mục tiêu định lượng cụ thể.
+P[71] (ChuThuong): Thứ nhất, về độ chính xác cài đặt thuần túy (from scratch), các thuật toán cốt lõi được viết trực tiếp bằng thư viện mảng NumPy trên Python 3.10+ (không gọi hàm phân đoạn đóng gói sẵn trong luồng xử lý chính) phải đạt độ tương đồng cao khi kiểm chứng với thư viện chuẩn (OpenCV, scikit-learn, scikit-image), thể hiện qua sai số toàn phương trung bình (MSE) của tâm cụm K-Means không vượt quá 10-4 và độ giao trên hợp (IoU) giữa vùng phân đoạn Watershed tự cài đặt so với cv2.watershed đạt từ 0,98 trở lên.
+P[72] (ChuThuong): Thứ hai, đối với bài toán phân đoạn đa vùng trên tập dữ liệu BSDS500, hệ thống cần đạt chỉ số Probabilistic Rand Index (PRI) trung bình 0,72 và Variation of Information (VI)  2,60; riêng thuật toán SLIC tự cài đặt (với K = 300 siêu điểm ảnh) phải đạt chỉ số Boundary Recall (BR)  0,78 tại mức dung sai biên  = 2px.
+P[73] (ChuThuong): Thứ ba, trong bài toán trích xuất chủ thể tiền cảnh trên tập Weizmann, pipeline kết hợp SLIC và Marker-controlled Watershed phải đạt chỉ số IoU trung bình 0,80 cùng hệ số Dice  0,88. Cuối cùng, về hiệu năng thực thi, toàn bộ hệ thống phải vận hành ổn định trên phần cứng CPU phổ thông với dung lượng bộ nhớ RAM tiêu thụ dưới 2 GB, thời gian phản hồi cho một thao tác xóa phông trên ứng dụng demo không vượt quá 2,5 giây/ảnh và thời gian phân đoạn SLIC hoặc K-Means (khi cố định K) nằm dưới ngưỡng 3,0 giây/ảnh.
+P[74] (ChuThuong): Về đối tượng và dữ liệu thực nghiệm, đề tài chỉ xử lý ảnh màu số hóa tự nhiên (phong cảnh, đồ vật đời thường, chân dung) ở định dạng Raster 24-bit RGB (3 kênh màu, mỗi kênh 8-bit với giá trị nguyên thuộc đoạn [0, 255]) và chuyển đổi nội bộ sang không gian màu đồng nhất thị giác CIELAB kết hợp tọa độ không gian (L, a, b, x, y). Quá trình đánh giá định lượng được giới hạn trên 200 ảnh thuộc tập kiểm thử của bộ dữ liệu BSDS500 (kích thước chuẩn 481 x 321 px hoặc 321 x 481 px) và 100 ảnh thuộc tập đối tượng đơn của bộ dữ liệu Weizmann (kích thước khoảng 300 x 225 px). Đối với ứng dụng demo xóa phông, hệ thống tiếp nhận ảnh đầu vào có độ phân giải tối đa 800 x 800 px kèm tín hiệu tương tác là một tọa độ nhấp chuột duy nhất (x0, y0) nằm bên trong vùng chủ thể cần tách (0  x0 < M, 0  y0 < N), trả về mặt nạ nhị phân B {0, 1}M x N cùng ảnh PNG 32-bit RGBA có kênh độ trong suốt Alpha.
+P[75] (ChuThuong): Về điều kiện chụp và các trường hợp loại trừ, hệ thống hướng tới các bức ảnh được chụp trong điều kiện ánh sáng tự nhiên hoặc ánh sáng phòng đồng đều, góc chụp chính diện hoặc nghiêng vừa phải, nơi chủ thể có ranh giới màu sắc hoặc kết cấu phân biệt tương đối rõ với hậu cảnh. Đề tài không giải quyết bài toán phân đoạn ngữ nghĩa (Semantic Segmentation) gán nhãn tên lớp đối tượng; không xử lý dữ liệu video thời gian thực, ảnh y tế chuyên sâu (X-quang, MRI) hay ảnh viễn thám đa phổ. Ngoài ra, do đặc thù của các thuật toán phân vùng dựa trên cường độ sáng và độ dốc biên cục bộ, nghiên cứu cũng loại trừ các trường hợp chủ thể có chi tiết biên quá mảnh hoặc bán trong suốt (như tóc bay, khói, sương mù, vật thể thủy tinh) cũng như các ảnh chụp thiếu sáng trầm trọng hoặc có bóng đổ gắt hòa lẫn hoàn toàn vào phông nền.
+P[76] (Muc): Chức năng bắt buộc và hướng mở rộng
+P[77] (ChuThuong): Các chức năng chính của hệ thống được phân công cụ thể cho từng thành viên theo chuẩn 5 vai trò CDIO được trình bày chi tiết trong Bảng 1.1.
+P[78] (TenBang): Bảng 1.1. Chức năng bắt buộc của đề tài
+P[79] (Muc): Bố cục báo cáo
+P[80] (ChuThuong): Báo cáo được tổ chức thành bốn chương nội dung chính, phần kết luận và các phụ lục quy chuẩn như sau:
+P[81] (ChuThuong): Chương 1. Tổng quan đề tài và bài toán nghiên cứu: Trình bày bối cảnh thực tế của bài toán tách nền ảnh sản phẩm và những khó khăn khi đối tượng có độ tương phản thấp hoặc bị dính liền. Đồng thời, chương này xác định các mục tiêu kỹ thuật định lượng và ma trận phân công nhiệm vụ cho các khối chức năng của hệ thống.
+P[82] (ChuThuong): Chương 2. Cơ sở lý thuyết và chứng minh toán học: Phân tích giải tích và chứng minh tính hội tụ của các thuật toán K-means, Mean-shift, cùng nguyên lý của Marker-Controlled Watershed và SLIC superpixel. Chương này cũng thiết lập hệ thống các công thức đo lường gồm IoU, Dice, PRI, VI và Boundary Recall trên hai bộ dữ liệu benchmark BSDS500 và Weizmann.
+P[83] (ChuThuong): Chương 3. Thiết kế và cài đặt hệ thống thuật toán: Mô tả chi tiết sơ đồ khối pipeline xử lý toàn trình và trình bày mã giả của hai thuật toán tự cài đặt từ đầu là Custom K-Means 5D và Custom SLIC. Bên cạnh đó, chương này đặc tả kiến trúc ứng dụng demo tương tác 1-click tích hợp trích xuất mặt nạ và lọc mịn biên Alpha Matting.
+P[84] (ChuThuong): Chương 4. Thực nghiệm, đánh giá kết quả và phân tích ca lỗi: Tổng hợp các bảng số liệu định lượng, so sánh hiệu năng giữa các thuật toán và khảo sát mức độ nhạy cảm của các siêu tham số. Chương này cũng mổ xẻ nguyên nhân bản chất của ba trường hợp phân đoạn thất bại điển hình và đề xuất hướng xử lý kỹ thuật.
+P[85] (ChuThuong): Kết luận và Phụ lục: Tổng kết các kết quả đạt được đối chiếu với mục tiêu đề ra, nêu rõ các hạn chế và đề xuất hướng phát triển tiếp theo. Đi kèm là danh mục tài liệu tham khảo chuẩn IEEE cùng bốn phụ lục về phân công đóng góp, biên bản họp nhóm, khai báo sử dụng AI và hướng dẫn tái lập thực nghiệm từ Git.
+P[88] (Chuong): DỮ LIỆU VÀ CƠ SỞ LÝ THUYẾT
+P[89] (Muc): Dữ liệu ảnh
+P[90] (ChuThuong): Nghiên cứu sử dụng hai bộ dữ liệu benchmark quốc tế kinh điển làm thước đo đánh giá khách quan:
+P[91] (TenBang): Bảng 2.1. Thống kê bộ dữ liệu thực nghiệm
+P[92] (ChuThuong): Nhóm phân chia dữ liệu theo quy chuẩn: $20\%$ số ảnh dùng để khảo sát tinh chỉnh siêu tham số ($h_s, h_r, m, K$) và $80\%$ số ảnh độc lập còn lại hoàn toàn dùng để đánh giá định lượng mù (blind test) nhằm tránh hiện tượng overfitting tham số
+P[94] (Muc): Mô hình toán học của bài toán phân đoạn ảnh và Không gian đặc trưng
+P[95] (TieuMuc): Định nghĩa hình thức của phân đoạn ảnh
+P[96] (ChuThuong): Gọi R là toàn bộ miền không gian hai chiều của bức ảnh có kích thước M x N. Phân đoạn ảnh là quá trình phân hoạch miền R thành n vùng con R1, R2, R3,…, Rn thỏa mãn đồng thời 5 tiên đề toán học sau:
+P[99] (ChuThuong): Rk là một tập liên thông (connected set), với mọi k = 1,2,…,n (2.2)
+P[101] (ChuThuong): (2.3)
+P[103] (ChuThuong): (2.4)
+P[105] (ChuThuong): với mọi vùng Ri và Rj kề nhau (2.5)
+P[107] (ChuThuong): Trong các công thức từ (2.1) đến (2.5), Q(Rk) là một vị từ logic (logical predicate) được định nghĩa trên tập các điểm thuộc vùng Rk nhằm đánh giá tính đồng nhất về màu sắc, mức xám hoặc kết cấu. Tiên đề (2.1) và (2.3) đảm bảo mọi điểm ảnh đều thuộc về duy nhất một vùng; tiên đề (2.2) yêu cầu mỗi vùng không bị đứt gãy rời rạc; tiên đề (2.4) và (2.5) khẳng định các điểm trong cùng một vùng phải tương đồng với nhau và hai vùng kề nhau phải khác biệt rõ rệt (nếu không chúng đã được hợp nhất thành một vùng).
+P[108] (TieuMuc): Không gian màu CIELAB và Vector đặc trưng 5 chiều
+P[109] (ChuThuong): Khoảng cách Euclide trong không gian màu RGB không phản ánh đúng sự khác biệt màu sắc mà mắt người cảm nhận. Do đó, ảnh được chuyển từ không gian RGB (đã chuẩn hóa tuyến tính) sang không gian trung gian CIE XYZ, sau đó chuyển sang không gian CIELAB theo công thức:
+P[110] (ChuThuong): L = 116 (Y/Yn) - 16
+P[111] (ChuThuong): a = 500 [(X/Xn) - (Y/Yn)]
+P[113] (ChuThuong): b = 200 [(Y/Yn) - (Z/Zn)] (2.6)
+P[114] (ChuThuong): trong đó (Xn, Yn, Zn) = (95.047, 100.000, 108.883) là tọa độ điểm trắng tham chiếu chuẩn D65, và hàm phi tuyến f(t) được xác định bởi:
+P[117] (ChuThuong): Ý nghĩa tham số: Kênh L [0, 100] biểu diễn độ sáng (Lightness), kênh a  [-128, 127] biểu diễn trục màu Xanh lá – Đỏ, kênh b  [-128, 127] biểu diễn trục màu Xanh dương – Vàng. Để kết hợp cả tính tương đồng màu sắc lẫn tính gắn kết không gian, mỗi điểm ảnh thứ i tại tọa độ (xi, yi) được biểu diễn bởi vector đặc trưng 5 chiều (đã chuẩn hóa tỷ lệ):
+
+--- Table 0 (3x2) ---
+Row 0: Giảng viên hướng dẫn: | TS. Cao Thị Luyên
+Row 1: Lớp học phần: | Xử lý ảnh-1-1-26 (N01)
+Row 2: Nhóm: | 13
+
+--- Table 1 (3x2) ---
+Row 0: Giảng viên hướng dẫn: | TS. Cao Thị Luyên
+Row 1: Lớp học phần: | Xử lý ảnh-1-1-26 (N01)
+Row 2: Nhóm: | 13
+
+--- Table 2 (2x4) ---
+Row 0: STT | Họ và tên | Mã sinh viên | Lớp
+Row 1: 1 | Hà Bình Minh (Trưởng nhóm) | 231230841 | Kỹ sư CNTT K64
+
+--- Table 3 (2x4) ---
+Row 0: STT | Họ và tên | Mã sinh viên | Chữ ký
+Row 1: 1 | Hà Binh Minh | 231230841 | Minh
+
+--- Table 4 (6x4) ---
+Row 0: STT | Chức năng | Kỹ thuật, thuật toán sử dụng | Người phụ trách
+Row 1: 1 | Tiền xử lý | Chuyển đổi không gian màu RGB  CIELAB, chuẩn hóa đặc trưng 5D (L, a, b, x, y) | Hà Bình Minh
+Row 2: 2 | Xử lý chính | K-means++ 5D tự động chọn K qua Silhouette; Mean-shift Gauss/Flat | Hà Bình Minh
+Row 3: 3 | Hậu xử lý và trích xuất | SLIC Superpixel (O(N)) và Marker-controlled Watershed ngập lụt | Hà Bình Minh
+Row 4: 4 | Đo lường và đánh giá | Tính toán độ đo IoU, Dice, PRI, VI, BR, MSE và vẽ biểu đồ kết quả | Hà Bình Minh
+Row 5: – | Hướng mở rộng | Tích hợp SLIC + Watershed tạo ứng dụng Demo Web tách nền 1-click | Hà Bình Minh
+
+--- Table 5 (3x5) ---
+Row 0: Nguồn dữ liệu | Số lượng ảnh | Kích thước | Định dạng | Giấy phép
+Row 1: BSDS500 (Berkeley) | 500 ảnh tự nhiên | 481 × 321 px | JPEG (RGB)10 | JPEG 24-bit
+Row 2: Weizmann Segmentation | 200 ảnh (100 ảnh đơn đối tượng, 100 ảnh 2 đối tượng)10 | 300 × 225 px | PNG 24-bit | Academic (Công khai)
